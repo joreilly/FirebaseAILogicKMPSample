@@ -2,7 +2,7 @@
 agp = "9.1.1"
 androidx-activityCompose = "1.13.0"
 androidx-ui-tooling = "1.12.1"
-coil = "3.6.3"
+coil = "3.7.0"
 compose-multiplatform = "1.12.2"
 firebaseBom = "35.1.0"
 googleServices = "4.5.0"
